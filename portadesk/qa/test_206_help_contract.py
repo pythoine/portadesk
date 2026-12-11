@@ -1,0 +1,44 @@
+"""Documentation behavior and source-level Help/menu checks; no Qt required."""
+import ast
+from pathlib import Path
+import tempfile
+import unittest
+from portadesk.services.documentation import resolve_readme, stage_readme
+ROOT=Path(__file__).resolve().parents[2]
+APP=(ROOT/'portadesk/app.py').read_text()
+HELP=(ROOT/'portadesk/widgets/window_parts/help_actions.py').read_text()
+
+def method(source,name):
+    return ast.get_source_segment(source,next(n for n in ast.walk(ast.parse(source)) if isinstance(n,ast.FunctionDef) and n.name==name))
+
+class HelpContract(unittest.TestCase):
+    def test_readme_root_and_package_copy(self):
+        root=ROOT/'README.md'; package=ROOT/'portadesk'
+        self.assertEqual(resolve_readme(ROOT,package),root)
+        self.assertEqual(root.read_bytes(),(package/'docs/README.md').read_bytes())
+    def test_bundled_fallback_and_missing(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); package=root/'portadesk'; (package/'docs').mkdir(parents=True)
+            with self.assertRaises(FileNotFoundError):resolve_readme(root,package)
+            copy=package/'docs/README.md';copy.write_text('# PortaDesk')
+            self.assertEqual(resolve_readme(root,package),copy)
+            public=root/'README.md';public.write_text('# Public README')
+            self.assertEqual(resolve_readme(root,package),public)
+    def test_staged_copy_survives_source_removal(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d); source=root/'README.md';source.write_bytes(b'# PortaDesk\r\n')
+            target=stage_readme(source,root/'cache');self.assertEqual(target.read_bytes(),source.read_bytes())
+            self.assertEqual(stage_readme(source,root/'cache'),target)
+            source.unlink();self.assertEqual(target.read_bytes(),b'# PortaDesk\r\n')
+    def test_help_order_and_routes(self):
+        setup=method(APP,'_setup_commands'); setup=setup[setup.index('bar.addMenu(self.help_menu)'):]
+        order=['self.documentation_action',"'Quick Tour…'",'self.keyboard_shortcuts_action',"'GitHub Repository'","'Raise an Issue'","'About PortaDesk'"]
+        self.assertEqual(sorted(order,key=setup.index),order)
+        self.assertIn("'Shift+F1'",setup); self.assertNotIn('setEnabled(False)',setup); self.assertIn('GITHUB_URL',setup); self.assertIn('ISSUES_URL',setup)
+        doc=method(HELP,'open_documentation'); self.assertIn('resolve_readme(',doc); self.assertIn('self.desktop_launcher.open_path(readme)',doc);self.assertNotIn('super().open_documentation',doc)
+    def test_tour_lifecycle_and_menu_grouping(self):
+        tour=method(HELP,'_show_quick_tour');self.assertIn('QWizard(self)',tour);self.assertIn('quick_tour_seen',tour);self.assertIn('wizard.finished.connect',tour)
+        self.assertIn('QTimer.singleShot(0, window._show_quick_tour)',method(APP,'run'))
+        self.assertIn('self.quick_tour_dialog.close()',method(APP,'closeEvent'))
+        setup=method(APP,'_setup_commands'); file,nav,view,settings=setup.split('        nav = self.navigation_menu')[0],setup.split('        nav = self.navigation_menu')[1].split('        view = self.view_menu')[0],setup.split('        view = self.view_menu')[1].split('        settings = bar.addMenu')[0],setup.split('        settings = bar.addMenu')[1]
+        self.assertIn("'Refresh Library'",file);self.assertIn("'Dashboard'",nav);self.assertIn('self.goto_page_action',nav);self.assertIn("'Focused Mode'",view);self.assertNotIn("'Focused Mode'",settings)
