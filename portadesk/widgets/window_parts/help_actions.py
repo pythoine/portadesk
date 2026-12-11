@@ -12,7 +12,7 @@ class HelpActionsMixin:
     def open_documentation(self):
         """Open the public README, not the historical reader manual."""
         try:
-            readme = resolve_readme(self.runtime.launcher_root, self.runtime.package_root)
+            readme = resolve_readme(self.runtime.package_root)
             if self.runtime.running_as_appimage or self.runtime.running_frozen:
                 cache = QStandardPaths.writableLocation(QStandardPaths.StandardLocation.CacheLocation)
                 if not cache:

@@ -1,17 +1,18 @@
 # PortaDesk
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Resolve the canonical public README; stage an identical durable copy for bundles."""
+"""Resolve the root public README; stage runtime-only copies for frozen bundles."""
 from pathlib import Path
 from hashlib import sha256
 from tempfile import NamedTemporaryFile
 import os
 
 
-def resolve_readme(launcher_root: Path, package_root: Path) -> Path:
-    for path in (launcher_root / "README.md", package_root.parent / "README.md", package_root / "docs" / "README.md"):
-        if path.is_file():
-            return path.resolve()
-    raise FileNotFoundError("The PortaDesk public README could not be found.")
+def resolve_readme(package_root: Path) -> Path:
+    """The only documentation source is README.md beside the package directory."""
+    path = package_root.parent / "README.md"
+    if path.is_file():
+        return path.resolve()
+    raise FileNotFoundError(f"The PortaDesk root README could not be found: {path}")
 
 
 def stage_readme(source: Path, cache: Path, icon: Path | None = None) -> Path:

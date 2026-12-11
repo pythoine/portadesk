@@ -14,7 +14,7 @@
 
 PortaDesk is a desktop PDF reader and library manager built around [PortaPad](https://github.com/pythoine/portapad)'s read-only PDF reader. It combines registered libraries, folder navigation, searchable document tables and configurable document tabs while keeping PDF files in ordinary folders on disk.
 
-Current release: **2.1.4**
+Current release: **2.1.5**
 
 Repository: <https://github.com/pythoine/portadesk>
 
@@ -159,7 +159,7 @@ PortaDesk stores application settings separately from PDF content using its per-
 
 ## Scope
 
-PortaDesk is a **PDF library manager and reader**, not a PDF editor. It does not provide PDF content editing, annotation editing, OCR or an embedded browser. Native package availability depends on the distribution and its Qt PDF support.
+PortaDesk is a **PDF library manager and reader** with printing and PDF joining. **Join PDFs** combines existing PDF documents into a separate output file without modifying the originals. PortaDesk does not provide PDF page-content or annotation editing, OCR or an embedded browser. Native package availability depends on the distribution and its Qt PDF support.
 
 ## License
 

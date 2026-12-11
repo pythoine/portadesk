@@ -1,7 +1,7 @@
 {
   "id": "portadesk",
   "name": "PortaDesk",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "description": "Read-only PDF reader and managed local PDF library.",
   "component_kind": "extension",
   "extensions": [],
