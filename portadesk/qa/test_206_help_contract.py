@@ -12,18 +12,30 @@ def method(source,name):
     return ast.get_source_segment(source,next(n for n in ast.walk(ast.parse(source)) if isinstance(n,ast.FunctionDef) and n.name==name))
 
 class HelpContract(unittest.TestCase):
-    def test_readme_root_and_package_copy(self):
+    def test_single_root_readme(self):
         root=ROOT/'README.md'; package=ROOT/'portadesk'
-        self.assertEqual(resolve_readme(ROOT,package),root)
-        self.assertEqual(root.read_bytes(),(package/'docs/README.md').read_bytes())
-    def test_bundled_fallback_and_missing(self):
+        self.assertEqual(resolve_readme(package),root)
+        self.assertEqual(list(ROOT.rglob('README.md')), [root])
+    def test_root_only_and_missing(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); package=root/'portadesk'; (package/'docs').mkdir(parents=True)
-            with self.assertRaises(FileNotFoundError):resolve_readme(root,package)
-            copy=package/'docs/README.md';copy.write_text('# PortaDesk')
-            self.assertEqual(resolve_readme(root,package),copy)
+            with self.assertRaises(FileNotFoundError):resolve_readme(package)
+            obsolete=package/'docs/README.md';obsolete.write_text('# Obsolete')
+            with self.assertRaises(FileNotFoundError):resolve_readme(package)
             public=root/'README.md';public.write_text('# Public README')
-            self.assertEqual(resolve_readme(root,package),public)
+            self.assertEqual(resolve_readme(package),public)
+            public.write_text('# Updated public README')
+            self.assertEqual(resolve_readme(package).read_text(),'# Updated public README')
+    def test_source_f1_opens_root_directly(self):
+        from types import SimpleNamespace
+        opened=[]
+        def fail(*args):
+            self.fail('Source F1 must not stage documentation or show a warning')
+        ns={'resolve_readme':resolve_readme,'stage_readme':fail,'sys':SimpleNamespace(platform='linux'), 'QMessageBox':SimpleNamespace(warning=fail)}
+        exec(method(HELP,'open_documentation'),ns)
+        fake=SimpleNamespace(runtime=SimpleNamespace(package_root=ROOT/'portadesk',running_as_appimage=False,running_frozen=False),desktop_launcher=SimpleNamespace(open_path=lambda p:opened.append(p) or True))
+        self.assertTrue(ns['open_documentation'](fake))
+        self.assertEqual(opened,[ROOT/'README.md'])
     def test_staged_copy_survives_source_removal(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); source=root/'README.md';source.write_bytes(b'# PortaDesk\r\n')

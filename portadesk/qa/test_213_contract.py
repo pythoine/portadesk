@@ -39,4 +39,8 @@ class TabDocumentationContract(unittest.TestCase):
             self.assertTrue(repr(key) in APP or repr(key) in READER or '"'+key+'"' in APP or '"'+key+'"' in READER,key)
         self.assertIn('when the PDF view has focus',section)
         self.assertIn('When document tabs are disabled',section)
-        self.assertEqual((ROOT/'README.md').read_bytes(),(ROOT/'portadesk/docs/README.md').read_bytes())
+        self.assertFalse((ROOT/'portadesk/docs/README.md').exists())
+        scope=README.split('## Scope\n',1)[1].split('## License',1)[0]
+        self.assertIn('**Join PDFs**',scope)
+        self.assertIn('without modifying the originals',scope)
+        self.assertIn('[PortaPad](https://github.com/pythoine/portapad)',README)

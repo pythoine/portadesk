@@ -48,12 +48,12 @@ class UniversalContract(unittest.TestCase):
 
     def test_frozen_documentation_and_logo(self):
         with tempfile.TemporaryDirectory() as temp:
-            stage = Path(temp)/'bundle'; pkg = stage/'portadesk'; (pkg/'docs').mkdir(parents=True)
-            fallback = pkg/'docs/README.md'; fallback.write_bytes((ROOT/'README.md').read_bytes())
-            self.assertEqual(resolve_readme(stage,pkg), fallback)
+            stage = Path(temp)/'bundle'; pkg = stage/'portadesk'; pkg.mkdir(parents=True)
+            public = stage/'README.md'; public.write_bytes((ROOT/'README.md').read_bytes())
+            self.assertEqual(resolve_readme(pkg), public)
             icon = PACKAGE/'assets/icons/portadesk.png'
-            cached = stage_readme(fallback, Path(temp)/'cache', icon)
-            fallback.unlink()
+            cached = stage_readme(public, Path(temp)/'cache', icon)
+            public.unlink()
             self.assertEqual(cached.read_bytes(), (ROOT/'README.md').read_bytes())
             self.assertEqual((cached.parent/'portadesk/assets/icons/portadesk.png').read_bytes(), icon.read_bytes())
 
