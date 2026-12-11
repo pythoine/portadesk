@@ -12,7 +12,7 @@
 
 **Friendly. Fast. Focused.**
 
-PortaDesk is a desktop PDF reader and library manager built around PortaPad's read-only PDF reader. It combines registered libraries, folder navigation, searchable document tables and configurable document tabs while keeping PDF files in ordinary folders on disk.
+PortaDesk is a desktop PDF reader and library manager built around [PortaPad](https://github.com/pythoine/portapad)'s read-only PDF reader. It combines registered libraries, folder navigation, searchable document tables and configurable document tabs while keeping PDF files in ordinary folders on disk.
 
 Current release: **2.1.4**
 
