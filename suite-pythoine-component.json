@@ -1,0 +1,22 @@
+{
+  "id": "portadesk",
+  "name": "PortaDesk",
+  "version": "2.1.4",
+  "description": "Read-only PDF reader and managed local PDF library.",
+  "component_kind": "extension",
+  "extensions": [],
+  "capabilities": {
+    "routing": false,
+    "open": false,
+    "create": false
+  },
+  "portable_command": [
+    "main.py"
+  ],
+  "icon": "portadesk/assets/icons/portadesk.png",
+  "publisher": "brunonlinespace",
+  "publisher_id": "brunonlinespace",
+  "desktop_id": "portadesk",
+  "appstream_id": "io.github.brunonlinespace.portadesk",
+  "repository": "https://github.com/pythoine/portadesk"
+}

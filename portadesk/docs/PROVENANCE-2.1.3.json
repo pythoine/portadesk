@@ -1,0 +1,14 @@
+{
+  "release": "2.1.3",
+  "parent": {
+    "filename": "PortaDesk-2.1.2-source.zip",
+    "sha256": "0a35ecf336e05ed98dc5495c482151ee403069e36f56a9fbe29a47b1f75fcfb1"
+  },
+  "scope": [
+    "tab labels and Navigate grouping",
+    "public README family Links format and shortcuts section",
+    "version and regression checks"
+  ],
+  "rejected_excluded": "2.1.1",
+  "historical_provenance": "portadesk/docs/PROVENANCE-2.1.2.json"
+}

@@ -1,0 +1,47 @@
+# Pythoine universal technical standard — Chunk 3
+## Application-owned native appearance
+
+**Status:** Revised proposed mandatory technical standard; not a release authorisation.  
+**Audience:** Application developers, packaging-factory maintainers and QA reviewers.  
+**Targets:** Portable Python, AppImage, Windows EXE (OneFile and OneDir), Flatpak, where supported.  
+**Use:** Self-contained. No prior conversation, application catalogue or particular factory version is required to understand the normative requirements. Historical implementation deviations are recorded separately in `Pythoine-Factory-Corrective-Audit-Register.md`.
+
+**Scope:** Remove dependence on factory-provided appearance while preserving approved visuals and platform-native behaviour. No theme redesign or cross-app harmonisation.
+
+### 1. Objective
+
+The application is the sole authority for its appearance. Portable Python, AppImage, Windows EXE and Flatpak MUST use the same application-owned appearance engine and resources under equivalent settings and host conditions. OS/toolkit-native rendering differences are legitimate; a distribution-specific theme substitution is not.
+
+### Universal architectural requirements (mandatory)
+
+- Pythoine applications MUST use one canonical application source for Portable Python, Linux AppImage, Windows EXE and Linux Flatpak wherever the application and its dependencies genuinely support the target. Platform-specific behaviour is permitted; distribution-specific copies of the application are not the solution.
+- Factories MUST be application-agnostic. No application catalogue, per-application factory profile, application-ID/name-based exception, special staging routine, resource substitution or compatibility rule may be required. A supported new application conforming to the contract MUST be accepted without changing factory source or adding a factory-side record.
+- Applications own identity, entry points, runtime dependencies, resources, appearance and application-specific validation. Factories own generic discovery, validation, technology packaging, target-runtime selection and artifact production. Reusable technology rules (e.g. Qt6 plugins or native libraries) may depend on declared technology, target OS, architecture and capabilities, never application identity. A common publisher trust policy is not an application exception; it must be applied uniformly.
+- Source-local declarations are permitted only under documented, validated generic schemas, as facts about requirements or resources, not as arbitrary build commands or transferred factory profiles. Unknown capabilities or unsupported targets MUST produce explicit diagnostics, not fabricated success or a new identity-based workaround.
+- Preserve the latest accepted application's functionality, stable identities, user data, configuration, approved artwork and locked files. Audit first, change only proven noncompliance, increment the version for every distinct changed source, regenerate checksums and synchronise release metadata. Do not issue an application or factory release without authorisation. Do not silently expand scope.
+- An existing exception is a migration defect, not a normative requirement. Preserve the last working release as a rollback baseline; validate the corrected application through a generic packaging path with the exception disabled in an isolated test build. Do not delete a working production path until its replacement is demonstrated. Do not add or expand exceptions during migration.
+- Report separately what was inspected, tested in source, built natively, launched, functionally verified, failed, blocked or deferred. No mock, manifest check or build plan certifies a native artifact. If necessary sources or native environments are absent, record the limitation rather than guessing or declaring closure.
+
+### 2. Mandatory appearance requirements
+
+- All application-specific themes, stylesheets, icon sets, artwork, editor colour schemes and appearance logic MUST be application-owned. Preserve each application's existing native theme modes, preferences, editor modes, toolbar/ribbon artwork, fonts and behaviour. Do not introduce new modes merely to make applications visually identical.
+- The application MUST run without factory QSS, factory-supplied iconsets, legacy build-only stylesheet directories, factory theme environment variables or a factory-specific theme-selection wrapper. Do not transplant factory QSS into the application. Use the existing approved native resources; report a missing native capability rather than silently replacing the theme.
+- Review legacy frozen-mode style lookups, including `packaging/appimage/styles/`, resource-path fallbacks and iconset selection. Preserve supported application-owned compatibility arguments if they remain meaningful, but they must not depend on external resources, force a theme for a distribution or alter the user's defaults.
+- All runtime assets MUST be located through predictable application/package-relative resource paths or a common resource resolver. Preserve logical resource paths in Portable, AppImage, PyInstaller OneFile/OneDir and Flatpak layouts. Do not rely on current working directory, build-machine paths, writable extraction directories or the presence of unbundled source files. Do not write preferences into the AppImage mount, frozen payload or Flatpak installation.
+- Native platform detection is permitted and necessary. Preserve Windows palette/style handling, Linux desktop integration and Qt (or other supported toolkit) theme detection; handle System, Light, Dark, retro appearance and editor colour schemes only where already supported. Respect supported Wayland/X11 and Windows native environments; do not force Linux-specific Qt platform themes on Windows or assume a host theme can be read inside Flatpak. A documented, application-owned fallback is acceptable when platform integration is genuinely unavailable.
+- Distinguish application theme from editor colour schemes and iconset preferences; switching one must not unintentionally change another. Existing theme selection, live changes, startup state, preference persistence, UI geometry and approved artwork must be preserved.
+- Factories may collect toolkit platform plugins, native libraries and other generic runtime prerequisites based on technology and target; they MUST NOT inject application-specific QSS, set app-specific theme variables, consume application-specific theme arguments, manufacture icons or change the application's appearance. Generic conversion of application-owned icons to platform formats is permitted without redesign. Validation may explicitly select native application-owned modes through the app's supported interface in isolated settings, never impose a different ordinary launch appearance.
+
+### 3. Acceptance criteria
+
+- [ ] Audit exact accepted source: theme engine, QSS/icon ownership, palette initialisation, OS and frozen branches, environment-variable use, all asset lookups and fallback logic. Determine whether external factory resources are actually used. If already independent, report compliance and make no changes.
+- [ ] Test generic packaging without injected QSS, theme overrides or app-specific resource substitutions. Validate all approved theme modes, editor schemes and iconsets that the app supports. Use equivalent settings and controlled clean profiles; do not overwrite the user's settings.
+- [ ] Compare Portable and isolated AppImage on Fedora and Linux Mint (and supported desktop/session types): startup, menus, toolbar/ribbon, dialogs, editor rendering, icons, document workflows, live theme changes and preference persistence.
+- [ ] Compare Portable Python and native Windows OneFile/OneDir EXE under supported Windows appearance settings. Check System/Light/Dark where offered, readable text/selection contrast, disabled controls, native dialogs, icons, scaling and persistence. Confirm Windows-specific rendering fixes are preserved.
+- [ ] For supported Flatpak targets, install and launch without app-specific styling or expanded sandbox permissions merely to read host themes. Verify native integration or documented fallback, readability and all approved app-owned modes/resources.
+- [ ] Verify frozen/installed resource completeness, missing-resource handling, unrelated functionality and byte-for-byte preservation of locked artwork. Compare against the accepted baseline; record discrepancies and every unexecuted check.
+- [ ] Prove an unknown compliant app receives no application-specific styles, injected environment variables or icon substitutions. No factory-owned QSS or identity-driven wrapper must remain in the generic path.
+
+### 4. Implementation instructions
+
+Fix only proven external appearance dependencies or native rendering regressions. Retain approved application-owned styles and assets; do not redesign. If the current application depends on a factory injection or a legacy staged layout, first demonstrate a generic build using its native appearance, then propose coordinated removal of the historical factory workaround. Keep the last accepted release available for regression comparison. Do not modify the central factory, copy factory QSS, change entry points, rename identities or implement unrelated recovery work in this chunk. Record pending native platform tests explicitly; source analysis is not visual acceptance.
