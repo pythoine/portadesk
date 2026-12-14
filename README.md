@@ -14,7 +14,7 @@
 
 PortaDesk is a desktop PDF reader and library manager built around [PortaPad](https://github.com/pythoine/portapad)'s read-only PDF reader. It combines registered libraries, folder navigation, searchable document tables and configurable document tabs while keeping PDF files in ordinary folders on disk.
 
-Current release: **2.1.5**
+Current release: **2.1.8**
 
 Repository: <https://github.com/pythoine/portadesk>
 
@@ -165,7 +165,7 @@ PortaDesk is a **PDF library manager and reader** with printing and PDF joining.
 
 PortaDesk is licensed under the **GNU General Public License v3.0 or later**.
 
-See `portadesk/LICENSE` for the complete license text.
+See `LICENSE` for the complete license text.
 
 ## Links
 

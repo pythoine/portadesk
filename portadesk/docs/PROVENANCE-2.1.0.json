@@ -1,0 +1,924 @@
+{
+  "release": "2.1.0",
+  "parent": {
+    "filename": "PortaDesk-2.0.9-source.zip",
+    "sha256": "650703b616813c7b21270039b776a1542f08b993ba7b72824c357bdde87e6053"
+  },
+  "summary_reference": {
+    "filename": "PortaDesk-2.0.2-source.zip",
+    "sha256": "93ee702d99792747f23f8d7a3aedab38e748410f0dd0a9be7d6b19b95b6ff051"
+  },
+  "original_input_sha256": {
+    "Archive(2).zip": "c1515614f95356de10a529871d08874375cb40bf223f881463d9bff23199032c",
+    "MaqaronyDesk-1.1.5-source.zip": "878f27ad9d95bdf95154ca05c32247aa3dcb84d4f21123de4bc45a3f059f1513",
+    "RiqatonyDesk-1.0.0-source.zip": "6ee18b7f5cd20df9581d8c720994c5a2670770b15cb6caa45e25817e36a9da58",
+    "Portapad-1.2.3-source.zip": "c49d663026facc2d9454ccf0b87137dffb9a08583aed12f09df8a494031fd24c",
+    "Pythoine-Universal-Technical-Standards.zip": "aa170ab45482dc41572ca63270767ddbd86ce10ad4681e84988483d8b4f11276"
+  },
+  "file_counts": {
+    "unchanged": 72,
+    "modified": 8,
+    "added": 1
+  },
+  "files": {
+    "requirements.txt": {
+      "sha256": "14d83c93c2fdd2deaea10fa299d15253fe131b005c00fdefa7caa2d15ef64531",
+      "parent_sha256": "14d83c93c2fdd2deaea10fa299d15253fe131b005c00fdefa7caa2d15ef64531",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "14d83c93c2fdd2deaea10fa299d15253fe131b005c00fdefa7caa2d15ef64531",
+        "mode": "new integration"
+      }
+    },
+    "suite-pythoine-component.json": {
+      "sha256": "eff8f67ef2f8e6ba7b581c88da4bb5b0c4e2796f2bb482aa12051d80b54d8f89",
+      "parent_sha256": "f806f2037a7e5ef6d94512e91d501f01c1c8993ac63985ecaf574ff11405450d",
+      "status": "modified",
+      "original_lineage": {
+        "output_sha256": "c9887001d96fcd6d1168ae368601bb267ce96df5705f3c92f2c72f5f9a5d00db",
+        "mode": "new integration"
+      }
+    },
+    "LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "parent_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/LICENSE",
+        "source_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      }
+    },
+    "main.py": {
+      "sha256": "1397aae4b357d6a2bb577b12bd201abdbed8b2b02ce504a14bfd03ccae60f7f9",
+      "parent_sha256": "1397aae4b357d6a2bb577b12bd201abdbed8b2b02ce504a14bfd03ccae60f7f9",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "9b9e259302ffedc3f78378c982c46ce60aa3928f984f507cc643cc485fb0f04d",
+        "mode": "new integration"
+      }
+    },
+    "README.md": {
+      "sha256": "ab2c8388acfc00291b2938f4f8d0af788fb9d36d927e62ca388e05bd57e6e056",
+      "parent_sha256": "b3b8057a2c517a3ae7ef0001a56960f7642392caacbf23adae532e9247f31fc1",
+      "status": "modified",
+      "original_lineage": {
+        "output_sha256": "97c9f07e245f143f80d2603772206905f21b49203d06f69b4d7048947e4bfe7f",
+        "mode": "new integration"
+      }
+    },
+    "qa/test_209_contract.py": {
+      "sha256": "8eb2266009204c626ee5b147668143ac2c8c4000fd1f243df34515e01ab2c9cb",
+      "parent_sha256": "8eb2266009204c626ee5b147668143ac2c8c4000fd1f243df34515e01ab2c9cb",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "new corrective"
+      }
+    },
+    "qa/test_source.py": {
+      "sha256": "ebafcf3a549da26537ea1a466ae9995caa83cd03e4a1d61a78061020436b3708",
+      "parent_sha256": "ebafcf3a549da26537ea1a466ae9995caa83cd03e4a1d61a78061020436b3708",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "ebafcf3a549da26537ea1a466ae9995caa83cd03e4a1d61a78061020436b3708",
+        "mode": "new integration"
+      }
+    },
+    "qa/test_206_help_contract.py": {
+      "sha256": "d4a0bfa10c6a02b07d9bb902560a1bdc020d38a99aef091f5cdc2d78eb134f87",
+      "parent_sha256": "d4a0bfa10c6a02b07d9bb902560a1bdc020d38a99aef091f5cdc2d78eb134f87",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "2.0.6 addition"
+      }
+    },
+    "qa/test_210_ribbon.py": {
+      "sha256": "16e5a7de74ff970102228c59f9b2f48e9d403c01f87f01d33bf217192426d384",
+      "parent_sha256": null,
+      "status": "added"
+    },
+    "qa/test_card_free.py": {
+      "sha256": "b2f0f8de8ddd14d2108024794970d15cb7b77526734f92f36ffb19794b3017b9",
+      "parent_sha256": "b2f0f8de8ddd14d2108024794970d15cb7b77526734f92f36ffb19794b3017b9",
+      "status": "unchanged",
+      "original_lineage": null
+    },
+    "qa/test_205_contract.py": {
+      "sha256": "805f3e191324e99833eb58fcaa9bfb0ec384dec419cfce671beab5ae7e220728",
+      "parent_sha256": "805f3e191324e99833eb58fcaa9bfb0ec384dec419cfce671beab5ae7e220728",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "2.0.6 addition"
+      }
+    },
+    "qa/test_208_appearance.py": {
+      "sha256": "e215f45f3d76a404fe2f766faa4f5285e10ddcac3ffa335af6eb4a828f455581",
+      "parent_sha256": "29d86365f6353e8e21ebc92c829978057f6ede499413993ed5cb85573d1b8dcf",
+      "status": "modified",
+      "original_lineage": {
+        "mode": "new corrective"
+      }
+    },
+    "qa/test_native_menu_contract.py": {
+      "sha256": "36ca27c1231f9da46b2541b695c0d9c68b0b5b5fd4ede4e9c2e6a1ab33137eac",
+      "parent_sha256": "36ca27c1231f9da46b2541b695c0d9c68b0b5b5fd4ede4e9c2e6a1ab33137eac",
+      "status": "unchanged",
+      "original_lineage": null
+    },
+    "reference/Pythoine-Chunk-01-Entry-Point.md": {
+      "sha256": "0d884dc1aebf98f8f1e9007e5eb52269b9c5b20068835a644c0a9edee5be3123",
+      "parent_sha256": "0d884dc1aebf98f8f1e9007e5eb52269b9c5b20068835a644c0a9edee5be3123",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "0d884dc1aebf98f8f1e9007e5eb52269b9c5b20068835a644c0a9edee5be3123",
+        "mode": "unchanged",
+        "source_archive": "Archive(2).zip / standards archive",
+        "source_path": "Pythoine-Chunk-01-Entry-Point.md",
+        "source_sha256": "0d884dc1aebf98f8f1e9007e5eb52269b9c5b20068835a644c0a9edee5be3123"
+      }
+    },
+    "reference/Pythoine-Chunk-03-Native-Appearance.md": {
+      "sha256": "75122b08462fdf61954f48b7f83cbcb33ed3c1beb5c2ffff0d29833d0026cbcf",
+      "parent_sha256": "75122b08462fdf61954f48b7f83cbcb33ed3c1beb5c2ffff0d29833d0026cbcf",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "75122b08462fdf61954f48b7f83cbcb33ed3c1beb5c2ffff0d29833d0026cbcf",
+        "mode": "unchanged",
+        "source_archive": "Archive(2).zip / standards archive",
+        "source_path": "Pythoine-Chunk-03-Native-Appearance.md",
+        "source_sha256": "75122b08462fdf61954f48b7f83cbcb33ed3c1beb5c2ffff0d29833d0026cbcf"
+      }
+    },
+    "reference/Pythoine-Chunk-02-Identity-and-Metadata.md": {
+      "sha256": "de3f08f132fb24e780ed230774c42a05d0d8ccb3d40c03207944a2ef8c4a58e2",
+      "parent_sha256": "de3f08f132fb24e780ed230774c42a05d0d8ccb3d40c03207944a2ef8c4a58e2",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "de3f08f132fb24e780ed230774c42a05d0d8ccb3d40c03207944a2ef8c4a58e2",
+        "mode": "unchanged",
+        "source_archive": "Archive(2).zip / standards archive",
+        "source_path": "Pythoine-Chunk-02-Identity-and-Metadata.md",
+        "source_sha256": "de3f08f132fb24e780ed230774c42a05d0d8ccb3d40c03207944a2ef8c4a58e2"
+      }
+    },
+    "reference/PortaDesk-Engineering-Directive-and-Parity-Contract.md": {
+      "sha256": "7948b98b801205de518b0c2a296f538bcac15d65314df60ea2da2a7a55d390bd",
+      "parent_sha256": "7948b98b801205de518b0c2a296f538bcac15d65314df60ea2da2a7a55d390bd",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "7948b98b801205de518b0c2a296f538bcac15d65314df60ea2da2a7a55d390bd",
+        "mode": "unchanged",
+        "source_archive": "Archive(2).zip / standards archive",
+        "source_path": "PortaDesk-Engineering-Directive-and-Parity-Contract.md",
+        "source_sha256": "7948b98b801205de518b0c2a296f538bcac15d65314df60ea2da2a7a55d390bd"
+      }
+    },
+    "reference/PortaDesk-0.1.4-vs-Desk-Source-Audit.md": {
+      "sha256": "e57f0fc51945eca77b52c9ecf7ab2bf461bc78bf3e7d9e31008c4eeb20417d7e",
+      "parent_sha256": "e57f0fc51945eca77b52c9ecf7ab2bf461bc78bf3e7d9e31008c4eeb20417d7e",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e57f0fc51945eca77b52c9ecf7ab2bf461bc78bf3e7d9e31008c4eeb20417d7e",
+        "mode": "unchanged",
+        "source_archive": "Archive(2).zip / standards archive",
+        "source_path": "PortaDesk-0.1.4-vs-Desk-Source-Audit.md",
+        "source_sha256": "e57f0fc51945eca77b52c9ecf7ab2bf461bc78bf3e7d9e31008c4eeb20417d7e"
+      }
+    },
+    "portadesk/app_constants.py": {
+      "sha256": "661b0baaf08ff2c02d32c77eb5cc0cf30f6f829cc6868c0c30de2a487004079e",
+      "parent_sha256": "c8f776fb93936cc1b000a58510c797cd7f857ad4fec1411950eeae8be12e0c55",
+      "status": "modified",
+      "original_lineage": {
+        "output_sha256": "08280d3d9cc8f8557f5f3c4d46028ab1480f35a9e8f32c837b919c40d25c5f66",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/app_constants.py",
+        "source_sha256": "787b0238d1ad4766f86638dd0d013bf099b534a6be1a55d912c08a1daa43b8cb"
+      }
+    },
+    "portadesk/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/__init__.py",
+        "source_sha256": "8548840426bee40c4cecbcf0fb9e901b3f69f93924c5d255202889f399d219db"
+      }
+    },
+    "portadesk/app.py": {
+      "sha256": "e55b85ae732b8791b20b66c40158879505e84ca1f077f5b93ea653c63923f2d8",
+      "parent_sha256": "47f15e0d07d9078d1c134d7e500bee78c5a9ca1819f1ffe379c8c522f3cf0542",
+      "status": "modified",
+      "original_lineage": {
+        "output_sha256": "6bce5f9f83fd7db40c40434d3cf2d9f2ca83fd92aeaffb26b0563c5ee65790ed",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/app.py",
+        "source_sha256": "8a8b48d686e795fadd8bbde8fa60d48a589440515b3984a555eb7a861cc5115b"
+      }
+    },
+    "portadesk/models/module_repository.py": {
+      "sha256": "07bf7133a7644bf4664ce645dfe3ffa40b5d584d9322fe2ce44f8c0f9c4e90ce",
+      "parent_sha256": "07bf7133a7644bf4664ce645dfe3ffa40b5d584d9322fe2ce44f8c0f9c4e90ce",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e1f69ea86842e890662f13f1daba5d2c0fcc20bb7f7bb5db75b3dab26b20dbbf",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/models/module_repository.py",
+        "source_sha256": "35c202d7add5c4226e76cde4bb6cded6d175fa8ca9da2b63bb26027bc41a83d0"
+      }
+    },
+    "portadesk/models/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/models/__init__.py",
+        "source_sha256": "91d124616ebba9fd4168b150e71d3435840a695c1b420308b30305cbd29477bd"
+      }
+    },
+    "portadesk/models/module_state_store.py": {
+      "sha256": "d55f9d154bcb4381285dcd09db263298da3df27411e490b714e240f517df3a37",
+      "parent_sha256": "d55f9d154bcb4381285dcd09db263298da3df27411e490b714e240f517df3a37",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "d55f9d154bcb4381285dcd09db263298da3df27411e490b714e240f517df3a37",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/models/module_state_store.py",
+        "source_sha256": "885be919ed48ad4ec13af82e09cddaa5dd9983f5396d269f8075d8dcabd0afac"
+      }
+    },
+    "portadesk/models/module.py": {
+      "sha256": "d0401df334a2c04abb9ec4c3120f490d8148c86b8f9184f31612283069337609",
+      "parent_sha256": "d0401df334a2c04abb9ec4c3120f490d8148c86b8f9184f31612283069337609",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "d0401df334a2c04abb9ec4c3120f490d8148c86b8f9184f31612283069337609",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/models/module.py",
+        "source_sha256": "109b3aa1e76ad43d07af3d6e0cfd1d4800cd3b84fede619023710580a1607b6c"
+      }
+    },
+    "portadesk/models/module_state.py": {
+      "sha256": "084dcd14f2ec44100cf525befa37eb8d18e601e1b90ac25450a9a6b324abeca1",
+      "parent_sha256": "084dcd14f2ec44100cf525befa37eb8d18e601e1b90ac25450a9a6b324abeca1",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "4298cc14cae87ffcdc3b1152e3ade349a08107fe31c1c9829f3f19cb8a6d9a53",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/models/module_state.py",
+        "source_sha256": "0c710716e5d25c99f0b24283d970e1f2e38d4906703fde94ac2177cbf96a533d"
+      }
+    },
+    "portadesk/models/workspace_folder.py": {
+      "sha256": "74c70015670c472c6963552aa55b3414c9d9dee4839818c996ebe3fa83beb841",
+      "parent_sha256": "74c70015670c472c6963552aa55b3414c9d9dee4839818c996ebe3fa83beb841",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "74c70015670c472c6963552aa55b3414c9d9dee4839818c996ebe3fa83beb841",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/models/workspace_folder.py",
+        "source_sha256": "41ed5dff99e46058a1309ad2c28404681d510ac3b13dc8b1fe44261c7289d437"
+      }
+    },
+    "portadesk/services/resources.py": {
+      "sha256": "99cedc427b60c985f477d80a824f46c24ee24d7ba2db8eb748d406cdc7384bc9",
+      "parent_sha256": "99cedc427b60c985f477d80a824f46c24ee24d7ba2db8eb748d406cdc7384bc9",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "99cedc427b60c985f477d80a824f46c24ee24d7ba2db8eb748d406cdc7384bc9",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/resources.py",
+        "source_sha256": "d6e83895f408523637f725f0be1fd4196c533df97cea9f5800afe982754892e3"
+      }
+    },
+    "portadesk/services/runtime_paths.py": {
+      "sha256": "46055d7cbf1c6dd244df7ad07a43a632774ac9e96d4abf25208af5e7b76bf3c2",
+      "parent_sha256": "46055d7cbf1c6dd244df7ad07a43a632774ac9e96d4abf25208af5e7b76bf3c2",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "478407dccad6df9f15f1490f6360b82b68c3ea7c308558470503ae410fab2104",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/runtime_paths.py",
+        "source_sha256": "35e79abf97ae6cf89cf0bcd4c2fc134883e0c1c61cee0f3b822d84382f70fc07"
+      }
+    },
+    "portadesk/services/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/__init__.py",
+        "source_sha256": "bb4a474d68a581b1949c2670d8e6adde3b5805251e5b26074998c663f8e4e0a9"
+      }
+    },
+    "portadesk/services/config_service.py": {
+      "sha256": "9709edcd091670349c6dc4e38b913c5af3e80d51d9fb4b47cbde061bca4fbde8",
+      "parent_sha256": "9709edcd091670349c6dc4e38b913c5af3e80d51d9fb4b47cbde061bca4fbde8",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "498b06cb2443860c5990669cac7400b6ac9d4e085592784b32e22ed035e08187",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/config_service.py",
+        "source_sha256": "76a83785e2fe59d112aecf4912d6730c92e803a7bd8817381aabd615d43bd60a"
+      }
+    },
+    "portadesk/services/documentation.py": {
+      "sha256": "11681fba4f860ead15ee8736df43f64cd7d53802ea6313d660473a01aea6d140",
+      "parent_sha256": "11681fba4f860ead15ee8736df43f64cd7d53802ea6313d660473a01aea6d140",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "2.0.6 addition"
+      }
+    },
+    "portadesk/services/file_io.py": {
+      "sha256": "f7bd461e66b1839b7b28d6457e60fe92caf2ec447db2aa4031fc54c96b758d02",
+      "parent_sha256": "f7bd461e66b1839b7b28d6457e60fe92caf2ec447db2aa4031fc54c96b758d02",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "f7bd461e66b1839b7b28d6457e60fe92caf2ec447db2aa4031fc54c96b758d02",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/file_io.py",
+        "source_sha256": "ecdaff2e6725ff1782b50523f2f7ccba7caf6a2122a2d11c1efe2e55204bfeef"
+      }
+    },
+    "portadesk/services/filesystem_watcher.py": {
+      "sha256": "5026f297d0d4de8e3cf7757b7b337556cedf1f00d02fd5f22c930f3cafa4c7e3",
+      "parent_sha256": "5026f297d0d4de8e3cf7757b7b337556cedf1f00d02fd5f22c930f3cafa4c7e3",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "c28c25951884bfdcc1b4bef215b0519924c1271b8eceea60ceba7f8dad1b03cc",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/filesystem_watcher.py",
+        "source_sha256": "829351b30149d63e6dc7fe85f2d091cb9f2051cf099b2ddc7720d166e86fd318"
+      }
+    },
+    "portadesk/services/project_registry.py": {
+      "sha256": "a609671ddb882f063f67d5b9d0221274d7492311cd8681acfa64f752902562ba",
+      "parent_sha256": "a609671ddb882f063f67d5b9d0221274d7492311cd8681acfa64f752902562ba",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "aecfb354751af504b223665035dddfbbb7ad94fc8bee339a309df94b8f8a0857",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/project_registry.py",
+        "source_sha256": "5b70ee7341a5746221345e1de7f88ce1f4eeeb468920d119da82c797cc49f32c"
+      }
+    },
+    "portadesk/services/desktop_launcher.py": {
+      "sha256": "8f3196afb84753afd5f851d0f9f5c6e2d2d94f24d6a5ca3b2d3a154a9dd27294",
+      "parent_sha256": "8f3196afb84753afd5f851d0f9f5c6e2d2d94f24d6a5ca3b2d3a154a9dd27294",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "8f3196afb84753afd5f851d0f9f5c6e2d2d94f24d6a5ca3b2d3a154a9dd27294",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/desktop_launcher.py",
+        "source_sha256": "91c9eec872d7dcb12c87c03473f952b840b6e81d96f0eacf67ce376a218ca82b"
+      }
+    },
+    "portadesk/services/desk_appearance.py": {
+      "sha256": "89aae365048faf930956156caec9771ea7ca237bf99745a0ccbcf55531898cb4",
+      "parent_sha256": "89aae365048faf930956156caec9771ea7ca237bf99745a0ccbcf55531898cb4",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "new corrective"
+      }
+    },
+    "portadesk/services/module_scanner.py": {
+      "sha256": "6b5508cd02c10b03e995bf3100914e4daecfa27ac0fcd464da95d50a734a4d2d",
+      "parent_sha256": "6b5508cd02c10b03e995bf3100914e4daecfa27ac0fcd464da95d50a734a4d2d",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "176bd495cdbd4e1186456baf678bc8e7271639959f913369e5324d1aebe4c148",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/module_scanner.py",
+        "source_sha256": "24308b249e51e99831ccd2e634709133b14995da3b2dcd0ed1ebc2722b700c0a"
+      }
+    },
+    "portadesk/services/open_document_monitor.py": {
+      "sha256": "43b7483e89fca79ad586222ebeb44112ffe98cf847a8a2f928346a364aed2c39",
+      "parent_sha256": "43b7483e89fca79ad586222ebeb44112ffe98cf847a8a2f928346a364aed2c39",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "43b7483e89fca79ad586222ebeb44112ffe98cf847a8a2f928346a364aed2c39",
+        "mode": "unchanged",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/services/open_document_monitor.py",
+        "source_sha256": "43b7483e89fca79ad586222ebeb44112ffe98cf847a8a2f928346a364aed2c39"
+      }
+    },
+    "portadesk/docs/README.md": {
+      "sha256": "ab2c8388acfc00291b2938f4f8d0af788fb9d36d927e62ca388e05bd57e6e056",
+      "parent_sha256": "b3b8057a2c517a3ae7ef0001a56960f7642392caacbf23adae532e9247f31fc1",
+      "status": "modified",
+      "original_lineage": {
+        "mode": "2.0.6 addition"
+      }
+    },
+    "portadesk/reader/shortcut_search.py": {
+      "sha256": "e7e5e92d06656a744997696798ce651236aa038c82f0356a6750c830084e6077",
+      "parent_sha256": "e7e5e92d06656a744997696798ce651236aa038c82f0356a6750c830084e6077",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e7e5e92d06656a744997696798ce651236aa038c82f0356a6750c830084e6077",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/shortcut_search.py",
+        "source_sha256": "e7e5e92d06656a744997696798ce651236aa038c82f0356a6750c830084e6077"
+      }
+    },
+    "portadesk/reader/keyboard_shortcuts.py": {
+      "sha256": "6702fe20f5e09232a6148171ba6ec4c660568bf047aa6667cbadc5119cdf9e48",
+      "parent_sha256": "6702fe20f5e09232a6148171ba6ec4c660568bf047aa6667cbadc5119cdf9e48",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e8f2d1ba13fc93237d94eca2b52776ee2085528e9932623935c241fa6447e3a6",
+        "mode": "adapted",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/keyboard_shortcuts.py",
+        "source_sha256": "fa890275ce9fb9dc3908efe6b2c94195df88f067a8bb59fe9477d6f6f9e97cbb"
+      }
+    },
+    "portadesk/reader/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "new integration"
+      }
+    },
+    "portadesk/reader/LICENSE": {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "parent_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/LICENSE",
+        "source_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      }
+    },
+    "portadesk/reader/pdf_join.py": {
+      "sha256": "71fefc03625b76772eefa2bac978cd12e4fa79b47b4ddb272f3f459d6a0a5664",
+      "parent_sha256": "71fefc03625b76772eefa2bac978cd12e4fa79b47b4ddb272f3f459d6a0a5664",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "71fefc03625b76772eefa2bac978cd12e4fa79b47b4ddb272f3f459d6a0a5664",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/pdf_join.py",
+        "source_sha256": "71fefc03625b76772eefa2bac978cd12e4fa79b47b4ddb272f3f459d6a0a5664"
+      }
+    },
+    "portadesk/reader/portapad.py": {
+      "sha256": "e4987a523bc26e1dcd7c87052eed897dde71c88605b565f789f04311c5aac6b9",
+      "parent_sha256": "e4987a523bc26e1dcd7c87052eed897dde71c88605b565f789f04311c5aac6b9",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "c2025d90df337f7efe7d24d5c0f54162ced1581bc409762931cb8be5103fe631",
+        "mode": "adapted",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/portapad.py",
+        "source_sha256": "e455094fda44a54c152a68986ea41491fafb1d6787dcfa8366f5f28231392e81"
+      }
+    },
+    "portadesk/widgets/ui_styles.py": {
+      "sha256": "e19c54486d9a81366c98e2ef39f68f2cc12c70f6db1cb287829d1c7a954d9e73",
+      "parent_sha256": "e19c54486d9a81366c98e2ef39f68f2cc12c70f6db1cb287829d1c7a954d9e73",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e19c54486d9a81366c98e2ef39f68f2cc12c70f6db1cb287829d1c7a954d9e73",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/ui_styles.py",
+        "source_sha256": "a689b177a0c5f5b3e0d0c54795503d706c340e460dbf1f08b8e560f39a8f81ac"
+      }
+    },
+    "portadesk/widgets/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/__init__.py",
+        "source_sha256": "0d14d9115fd2b96b33a3a97b2b4b594190ac16a36a07f4b04b02dfb755faceed"
+      }
+    },
+    "portadesk/widgets/shell_ribbon.py": {
+      "sha256": "cf89363f61952e9f7164eb718bf21152ae33dc6c161ff345b2ff9032dd353bf0",
+      "parent_sha256": "6472a819e1776714d7b7f0fd086452cb0554949dd37c8abad6f4f50529d8de0e",
+      "status": "modified",
+      "original_lineage": {
+        "output_sha256": "450793074784d9561595ad16844953a9d55a16f19e80897e4df512bca9905203",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/shell_ribbon.py",
+        "source_sha256": "3b2868bce454f72a38cce068beca0802959772ed26c173114a2ba558cc501845"
+      }
+    },
+    "portadesk/widgets/loading_indicator.py": {
+      "sha256": "299c007751c186187ad4f7072dee4c44f8530db82bf8f61ce882699759d3ef5b",
+      "parent_sha256": "299c007751c186187ad4f7072dee4c44f8530db82bf8f61ce882699759d3ef5b",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "299c007751c186187ad4f7072dee4c44f8530db82bf8f61ce882699759d3ef5b",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/loading_indicator.py",
+        "source_sha256": "1c3be02e77b5c0055e402b7f8334c627558f28a28c782451547eb97ebbcec5d9"
+      }
+    },
+    "portadesk/controllers/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/controllers/__init__.py",
+        "source_sha256": "b60c4558fcd85d12929e5e05cbb49af851b5bc9d89387d2ec93332f979a9143c"
+      }
+    },
+    "portadesk/controllers/file_actions.py": {
+      "sha256": "dee377717c22577e58ba91d8d2a536a8201f3fbdc43879cb064db742bf9e8b3f",
+      "parent_sha256": "dee377717c22577e58ba91d8d2a536a8201f3fbdc43879cb064db742bf9e8b3f",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "1ea1e1824def227ca0acbafe24a115d9e8c42be6e49906ef88d34b324961b085",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/controllers/file_actions.py",
+        "source_sha256": "25fadb8df956f2e6e51696722a612758148e5159ecec3b7c053fc6140f4b21c2"
+      }
+    },
+    "portadesk/widgets/workspace/inventory.py": {
+      "sha256": "44cfd691876e03bf23f6666d1a4c51267cb1662d4418d74edc47a159bd13878e",
+      "parent_sha256": "44cfd691876e03bf23f6666d1a4c51267cb1662d4418d74edc47a159bd13878e",
+      "status": "unchanged",
+      "original_lineage": null
+    },
+    "portadesk/widgets/workspace/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/workspace/__init__.py",
+        "source_sha256": "f86494f90b85ab17c9e6f5ee9d55bb40c557496c06ad903c6400a333ede7b1d4"
+      }
+    },
+    "portadesk/widgets/workspace/workspace_panel.py": {
+      "sha256": "bd4e369c78a4f3aa8d259cac14e2076fd86c89e148e8225fe071939f1c34b059",
+      "parent_sha256": "bd4e369c78a4f3aa8d259cac14e2076fd86c89e148e8225fe071939f1c34b059",
+      "status": "unchanged",
+      "original_lineage": null
+    },
+    "portadesk/widgets/workspace/navigation.py": {
+      "sha256": "65a29dbc538d06a4e1e309b2e5b0979d175cb06275420af36ca0f320feff251f",
+      "parent_sha256": "65a29dbc538d06a4e1e309b2e5b0979d175cb06275420af36ca0f320feff251f",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "3efc6674dd93ece448fe85771068751e27da9ba9db635908e8f19d97f35aa7cf",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/workspace/navigation.py",
+        "source_sha256": "10c5a383d86866b85d02f9575072423db562b7089bf3d7b599f6a6d32b728f14"
+      }
+    },
+    "portadesk/widgets/workspace/folder_dashboard.py": {
+      "sha256": "11e3e5bc8046731d1b3b7ad340cf828bcff0377b0fea8c49f8af09c42728b5d6",
+      "parent_sha256": "11e3e5bc8046731d1b3b7ad340cf828bcff0377b0fea8c49f8af09c42728b5d6",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "ddd1e1ecb4e18cb66bc19adf7b54d99fd5a2adfb69742c5cd9084263441a5ba0",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/workspace/folder_dashboard.py",
+        "source_sha256": "75b664242f42e0c6e4ff753d3f0dd4430e16471c0576d036eb262cd017c0e581"
+      }
+    },
+    "portadesk/widgets/workspace/dashboard.py": {
+      "sha256": "6b4172e4d7fbf8ad37068314fcaf18fcba4bc72f2aa6e62266d93f2fa620e35e",
+      "parent_sha256": "6b4172e4d7fbf8ad37068314fcaf18fcba4bc72f2aa6e62266d93f2fa620e35e",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "49c14c08b8c30cebbb7fa3b7d3c1f3fdb034783cbf482714e71c1a88e4f3c117",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/workspace/dashboard.py",
+        "source_sha256": "99b080f7b5888bfdb372ba1a09066ef4fdd3e17b25663e43ebf83e7506b1dc39"
+      }
+    },
+    "portadesk/widgets/window_parts/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/window_parts/__init__.py",
+        "source_sha256": "6e752674188b63dbb756c657e43a181970076ea877d5b1ec5b3877ae5be4db0e"
+      }
+    },
+    "portadesk/widgets/window_parts/document_tabs.py": {
+      "sha256": "3fe42250d874d1fd13a554a463c45e69881f311a8dcee0144da6c22ea1699b69",
+      "parent_sha256": "3fe42250d874d1fd13a554a463c45e69881f311a8dcee0144da6c22ea1699b69",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "facb2595ad42e3aa52084ba95a72016cad2188f70df225cb53003f5bfe474b9a",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/window_parts/document_tabs.py",
+        "source_sha256": "3a24a506fcce1690afd73b5143db94ea5882f6e9f985e6fd59dfc643fdbc0646"
+      }
+    },
+    "portadesk/widgets/window_parts/help_actions.py": {
+      "sha256": "f9f56dbae139e197a17996e646a005f449236ac9d916f68bdb7eb4f5d791a6d2",
+      "parent_sha256": "0c31a6b9230ea58a092b7b6d17a8a786374e10ed160bf0558ebe0ceeab2d8899",
+      "status": "modified",
+      "original_lineage": {
+        "mode": "adapted from MaqaronyDesk 1.1.5",
+        "source": "maqarony_desk/widgets/window_parts/help_actions.py"
+      }
+    },
+    "portadesk/widgets/window_parts/navigation_history.py": {
+      "sha256": "55de88a2bf24928234f595aed368b7d79af378e4867eaca285c70a4032882e84",
+      "parent_sha256": "55de88a2bf24928234f595aed368b7d79af378e4867eaca285c70a4032882e84",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "55de88a2bf24928234f595aed368b7d79af378e4867eaca285c70a4032882e84",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/window_parts/navigation_history.py",
+        "source_sha256": "9fdf6608161bd47513edfb074965de61f4d6b8fd9e8b3132802d4e92daf08650"
+      }
+    },
+    "portadesk/widgets/dialogs/projects_dialog.py": {
+      "sha256": "9654747040369682b7144315fce96b8cc03e0a6928b73d553e74585f48c3245c",
+      "parent_sha256": "9654747040369682b7144315fce96b8cc03e0a6928b73d553e74585f48c3245c",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "6a7fd30650762059386a73874a395b69add01187de96e1410dbe818f47eaed13",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/dialogs/projects_dialog.py",
+        "source_sha256": "b6975d488148e56ce0b3117ed398b3d2143af2e283443991e3fc55ac4f53e2c2"
+      }
+    },
+    "portadesk/widgets/dialogs/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parent_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/dialogs/__init__.py",
+        "source_sha256": "63cf5d149bb958ab860d2bc8dbf2738ee281c3f4f94283ef75beec680b1bcfb9"
+      }
+    },
+    "portadesk/widgets/dialogs/first_run_dialog.py": {
+      "sha256": "48901b6e1fc2235b0838b2f1fa3b2dc4f5575c7af08252c531901ceb14b2ef17",
+      "parent_sha256": "48901b6e1fc2235b0838b2f1fa3b2dc4f5575c7af08252c531901ceb14b2ef17",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "cb5763d207499e22e2191fedb606c07c93694d9638994ab20a722d9f38337ee8",
+        "mode": "adapted",
+        "source_archive": "MaqaronyDesk-1.1.5-source.zip",
+        "source_path": "MaqaronyDesk-1.1.5-source/maqarony_desk/widgets/dialogs/first_run_dialog.py",
+        "source_sha256": "5884284270fcfe6e2ca9ec04f45e2f6ff4d510afe35aa58b2fd1474c2a3ecfdf"
+      }
+    },
+    "portadesk/widgets/dialogs/about_dialog.py": {
+      "sha256": "3cbe986be395af9d184e2f1a92354e210b15a1052b3fef3a44f1d69ea83c8822",
+      "parent_sha256": "3cbe986be395af9d184e2f1a92354e210b15a1052b3fef3a44f1d69ea83c8822",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "2.0.6 addition"
+      }
+    },
+    "portadesk/widgets/dialogs/closing_dialog.py": {
+      "sha256": "9c8f60d39d73eb772436f0d1e74b07b17400e5cb75b2eadcd6731d976a1cb4a4",
+      "parent_sha256": "9c8f60d39d73eb772436f0d1e74b07b17400e5cb75b2eadcd6731d976a1cb4a4",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "2.0.6 addition"
+      }
+    },
+    "portadesk/reader/docs/Portapad-Documentation.pdf": {
+      "sha256": "8c242c28292063fd8dad249c4e8c55073681ba2fdf9eb195283e722a4955def9",
+      "parent_sha256": "8c242c28292063fd8dad249c4e8c55073681ba2fdf9eb195283e722a4955def9",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "8c242c28292063fd8dad249c4e8c55073681ba2fdf9eb195283e722a4955def9",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/docs/Portapad-Documentation.pdf",
+        "source_sha256": "8c242c28292063fd8dad249c4e8c55073681ba2fdf9eb195283e722a4955def9"
+      }
+    },
+    "portadesk/reader/assets/icons/portapad.svg": {
+      "sha256": "606683e88d965697ad2a19c0f2b4ed68ab50f5b236f8daeff94239ad6cb60a11",
+      "parent_sha256": "606683e88d965697ad2a19c0f2b4ed68ab50f5b236f8daeff94239ad6cb60a11",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "606683e88d965697ad2a19c0f2b4ed68ab50f5b236f8daeff94239ad6cb60a11",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/portapad.svg",
+        "source_sha256": "606683e88d965697ad2a19c0f2b4ed68ab50f5b236f8daeff94239ad6cb60a11"
+      }
+    },
+    "portadesk/reader/assets/icons/portapad.ico": {
+      "sha256": "9c9df62db7ccb6e7ae4486c65678e1b52e7d29396275f3c9eeb0cd7d570ffa74",
+      "parent_sha256": "9c9df62db7ccb6e7ae4486c65678e1b52e7d29396275f3c9eeb0cd7d570ffa74",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "9c9df62db7ccb6e7ae4486c65678e1b52e7d29396275f3c9eeb0cd7d570ffa74",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/portapad.ico",
+        "source_sha256": "9c9df62db7ccb6e7ae4486c65678e1b52e7d29396275f3c9eeb0cd7d570ffa74"
+      }
+    },
+    "portadesk/reader/assets/icons/portapad.png": {
+      "sha256": "159aa17f552dde3adfaf9b5cf42e692f099f13fb3a8a7610aecaca38c7bc06e6",
+      "parent_sha256": "159aa17f552dde3adfaf9b5cf42e692f099f13fb3a8a7610aecaca38c7bc06e6",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "159aa17f552dde3adfaf9b5cf42e692f099f13fb3a8a7610aecaca38c7bc06e6",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/portapad.png",
+        "source_sha256": "159aa17f552dde3adfaf9b5cf42e692f099f13fb3a8a7610aecaca38c7bc06e6"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/256x256/apps/portapad.png": {
+      "sha256": "705c13842d9e280085edaecf4d92ed44d35104a42e9182e5f3b1d0eb1731b409",
+      "parent_sha256": "705c13842d9e280085edaecf4d92ed44d35104a42e9182e5f3b1d0eb1731b409",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "705c13842d9e280085edaecf4d92ed44d35104a42e9182e5f3b1d0eb1731b409",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/256x256/apps/portapad.png",
+        "source_sha256": "705c13842d9e280085edaecf4d92ed44d35104a42e9182e5f3b1d0eb1731b409"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/48x48/apps/portapad.png": {
+      "sha256": "5600ed8cd500a4786286a3abfa5b4df78849fd9537ffaaf62118ef3f3aeb1d38",
+      "parent_sha256": "5600ed8cd500a4786286a3abfa5b4df78849fd9537ffaaf62118ef3f3aeb1d38",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "5600ed8cd500a4786286a3abfa5b4df78849fd9537ffaaf62118ef3f3aeb1d38",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/48x48/apps/portapad.png",
+        "source_sha256": "5600ed8cd500a4786286a3abfa5b4df78849fd9537ffaaf62118ef3f3aeb1d38"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/64x64/apps/portapad.png": {
+      "sha256": "d95ffa57854f2c6a1f07c813aad7b17ca99b392d2c4a6f3b3b753a57e1cd6f53",
+      "parent_sha256": "d95ffa57854f2c6a1f07c813aad7b17ca99b392d2c4a6f3b3b753a57e1cd6f53",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "d95ffa57854f2c6a1f07c813aad7b17ca99b392d2c4a6f3b3b753a57e1cd6f53",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/64x64/apps/portapad.png",
+        "source_sha256": "d95ffa57854f2c6a1f07c813aad7b17ca99b392d2c4a6f3b3b753a57e1cd6f53"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/512x512/apps/portapad.png": {
+      "sha256": "18d5264d7ad6326a5445f79b9a5b8ea782ccce9bc3d0390aa43e17e85d97a55c",
+      "parent_sha256": "18d5264d7ad6326a5445f79b9a5b8ea782ccce9bc3d0390aa43e17e85d97a55c",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "18d5264d7ad6326a5445f79b9a5b8ea782ccce9bc3d0390aa43e17e85d97a55c",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/512x512/apps/portapad.png",
+        "source_sha256": "18d5264d7ad6326a5445f79b9a5b8ea782ccce9bc3d0390aa43e17e85d97a55c"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/32x32/apps/portapad.png": {
+      "sha256": "fd141b4714fd3cc54cec77032e82c40bd5773c3236ea0bfeee5cabfc10375bc5",
+      "parent_sha256": "fd141b4714fd3cc54cec77032e82c40bd5773c3236ea0bfeee5cabfc10375bc5",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "fd141b4714fd3cc54cec77032e82c40bd5773c3236ea0bfeee5cabfc10375bc5",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/32x32/apps/portapad.png",
+        "source_sha256": "fd141b4714fd3cc54cec77032e82c40bd5773c3236ea0bfeee5cabfc10375bc5"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/16x16/apps/portapad.png": {
+      "sha256": "5f3888e2b109248fc81f1d3b0081d0cba8c3862d05524368644eb800ebcb2465",
+      "parent_sha256": "5f3888e2b109248fc81f1d3b0081d0cba8c3862d05524368644eb800ebcb2465",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "5f3888e2b109248fc81f1d3b0081d0cba8c3862d05524368644eb800ebcb2465",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/16x16/apps/portapad.png",
+        "source_sha256": "5f3888e2b109248fc81f1d3b0081d0cba8c3862d05524368644eb800ebcb2465"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/22x22/apps/portapad.png": {
+      "sha256": "fddb88407e43bd1e8afa491a7ccfd8fc7c4c1780a2a07d8e05563946f2765eee",
+      "parent_sha256": "fddb88407e43bd1e8afa491a7ccfd8fc7c4c1780a2a07d8e05563946f2765eee",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "fddb88407e43bd1e8afa491a7ccfd8fc7c4c1780a2a07d8e05563946f2765eee",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/22x22/apps/portapad.png",
+        "source_sha256": "fddb88407e43bd1e8afa491a7ccfd8fc7c4c1780a2a07d8e05563946f2765eee"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/128x128/apps/portapad.png": {
+      "sha256": "728b9949d6445e742000b10c479c38b3c42e3c4c0dfda8ea2fb8d3f980efaa6b",
+      "parent_sha256": "728b9949d6445e742000b10c479c38b3c42e3c4c0dfda8ea2fb8d3f980efaa6b",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "728b9949d6445e742000b10c479c38b3c42e3c4c0dfda8ea2fb8d3f980efaa6b",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/128x128/apps/portapad.png",
+        "source_sha256": "728b9949d6445e742000b10c479c38b3c42e3c4c0dfda8ea2fb8d3f980efaa6b"
+      }
+    },
+    "portadesk/reader/assets/icons/hicolor/24x24/apps/portapad.png": {
+      "sha256": "da2425909a7650268763fdd24d2cc08432a95aa667e6ef36d6c10515b683c376",
+      "parent_sha256": "da2425909a7650268763fdd24d2cc08432a95aa667e6ef36d6c10515b683c376",
+      "status": "unchanged",
+      "original_lineage": {
+        "output_sha256": "da2425909a7650268763fdd24d2cc08432a95aa667e6ef36d6c10515b683c376",
+        "mode": "unchanged",
+        "source_archive": "Portapad-1.2.3-source.zip",
+        "source_path": "Portapad-1.2.3-source/portapad/assets/icons/hicolor/24x24/apps/portapad.png",
+        "source_sha256": "da2425909a7650268763fdd24d2cc08432a95aa667e6ef36d6c10515b683c376"
+      }
+    },
+    "portadesk/assets/icons/portadesk.png": {
+      "sha256": "d29427d7aea56a1887cbc19b507a85a6e50ce3e683afcdf2f974262f3bb6ba34",
+      "parent_sha256": "d29427d7aea56a1887cbc19b507a85a6e50ce3e683afcdf2f974262f3bb6ba34",
+      "status": "unchanged",
+      "original_lineage": {
+        "mode": "byte-identical Phase 1 restoration",
+        "source_archive": "PortaDesk-0.1.3-source(1).zip",
+        "source_path": "PortaDesk-0.1.3-source/portadesk/assets/icons/portadesk.png",
+        "source_sha256": "d29427d7aea56a1887cbc19b507a85a6e50ce3e683afcdf2f974262f3bb6ba34"
+      }
+    }
+  },
+  "additional_authorities": {
+    "appearance_reference": {
+      "filename": "PortaDesk-0.1.3-source(1).zip",
+      "sha256": "7b6717851176657f2e3704279d730b146ba4f75280a488eef910387aef59b931",
+      "scope": "Desk palette, named stylesheet rules and presentation geometry only; no vendor appearance files"
+    },
+    "rejected_appearance_reference": {
+      "filename": "PortaDesk-2.0.7-source.zip",
+      "sha256": "5933b8f2ac1c7723d7fd38cb200fbdafb213be8beeb7dcabb5bfc5efa0bdc88a",
+      "scope": "reuse Light/Dark selection and configuration wiring only; not the appearance or release baseline"
+    }
+  },
+  "logo_reference": {
+    "filename": "PortaDesk-0.1.3-source(1).zip",
+    "sha256": "7b6717851176657f2e3704279d730b146ba4f75280a488eef910387aef59b931"
+  }
+}

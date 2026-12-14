@@ -1,0 +1,14 @@
+{
+  "release": "2.1.4",
+  "parent": {
+    "filename": "PortaDesk-2.1.3-source.zip",
+    "sha256": "5bd52c7c6010992f011f193727fbfa497d0354cb35f7a5fb4e1ee6dc89b1fa8c"
+  },
+  "scope": [
+    "native dropdown frame and arrow appearance",
+    "document-tab native close control placement",
+    "version and QA"
+  ],
+  "rejected_excluded": "2.1.1",
+  "historical_provenance": "portadesk/docs/PROVENANCE-2.1.3.json"
+}

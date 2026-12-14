@@ -1,0 +1,17 @@
+{
+  "release": "2.1.5",
+  "parent": {
+    "filename": "PortaDesk-2.1.4-README-corrected-source.zip",
+    "sha256": "12dc59b361d7a4486042595d6dbbbda8782801fd1fbc444532b9b7c3f723f84b"
+  },
+  "implementation_intermediate": {
+    "filename": "PortaDesk-2.1.4-Single-README-source.zip",
+    "sha256": "c069d490f96e86c54afb6bd22e0925e69ecc95ec469d283f61e80d6e77600b95"
+  },
+  "scope": [
+    "single authoritative root README and direct source F1 routing",
+    "README scope acknowledges PDF joining",
+    "version identity correction; no new functional edits relative to intermediate"
+  ],
+  "supersedes_misversioned_intermediate": true
+}
